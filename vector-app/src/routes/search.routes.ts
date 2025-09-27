@@ -6,6 +6,9 @@ const router = Router();
 
 // Setup collection once
 initCollection(1536); // OpenAI embedding vector size = 1536
+router.get("/test", async (req, res) => {
+  res.json({ message: "Api Running Success" });
+});
 
 // Insert new text
 router.post("/add", async (req, res) => {
